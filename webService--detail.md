@@ -1,6 +1,6 @@
-1.   领取年龄变更（试算）  R00102000059	  保全  
+1.领取年龄变更（试算）  R00102000059  保全  
 com.nci.tunan.cs.impl.peripheral.exports.r00102000059.igetyearedorucc.getyearquery.ws.GetYearEdorUccWSImpl
-2. 
-
+2.保全收付费信息查询   R00101000027   保全
+com.nci.tunan.cs.impl.peripheral.exports.r00101000027.icspaymessageucc.querycspaymessage.ws.CSPayMessageUccWSImpl
 
  
