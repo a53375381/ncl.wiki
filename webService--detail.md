@@ -10,6 +10,7 @@ com.nci.tunan.pa.impl.peripheral.exports.r00102000230.inetservepersonucc.queryne
 4.人员新增 R00102000604 保单
 com.nci.tunan.pa.impl.peripheral.exports.r00102000604.iagentpersonadducc.queryagentperson.ws.AgentPersonAddUccWSImpl
 
-
+5.保全批改信息查询(险种层面) R00101000023	保全
+com.nci.tunan.cs.impl.peripheral.exports.r00101000023.icspolicychangequeryucc.querycspolicychangelist.ws.CsPolicyChangeQueryUccWSImpl
 
  
