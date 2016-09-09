@@ -13,4 +13,7 @@ com.nci.tunan.pa.impl.peripheral.exports.r00102000604.iagentpersonadducc.queryag
 5.保全批改信息查询(险种层面) R00101000023	保全
 com.nci.tunan.cs.impl.peripheral.exports.r00101000023.icspolicychangequeryucc.querycspolicychangelist.ws.CsPolicyChangeQueryUccWSImpl
 
+6.客户账户领取提交 R00102000658	保全
+com.nci.tunan.cs.impl.peripheral.exports.r00102000658.icsendorseaisubmitucc.submitendorseai.ws.CsEndorseAISubmitUccWSImpl
+
  
